@@ -5,3 +5,8 @@
 .context-menu-selection {}
 .context-menu-selection:hover {}
 
+[class^="icon-"],
+[class*=" icon-"] {
+  background-repeat: no-repeat;
+  background-position: left center;
+}
